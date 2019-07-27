@@ -44,6 +44,6 @@ expensive example.co -i
 ```
 </td></tr>
 <tr><td>
-  <img alt="Viewing information for a single domain." src="doc/info.gif" />
+  [[info.gif|alt=Viewing information for a single domain.]]
 </td></tr>
 </table>
