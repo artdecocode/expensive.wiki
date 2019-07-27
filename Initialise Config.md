@@ -1,8 +1,15 @@
-To update or initialise stored configuration values (e.g., on the first use, or to change an `API` key), run the `-I` or `--init` command. The [Configuration](#configuration) section explains how settings are stored in more detail.
+To update or initialise stored configuration values (e.g., on the first use, or to change an `API` key), run the `-I` or `--init` command. The [Configuration](../../#configuration) section explains how settings are stored in more detail.
 
-<code>expensive --init</code>
+<table>
+<tr/>
+<tr><td>
+
+```sh
+expensive --init
+```
+</td></tr>
 <table>
 <tr><td>
-  <img alt="Updating the stored configuration." src="doc/init.gif" />
+  [[init.gif|alt=Updating the stored configuration.]]
 </td></tr>
 </table>

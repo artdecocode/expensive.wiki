@@ -4,37 +4,56 @@ To start a domain check in multiple zones, enter a word without a domain. Multip
 expensive domain[ domain2 ...domainN] [-f] [-z com,co,etc]
 ```
 
-|     arg     |                                                description                                                |
-| ----------- | --------------------------------------------------------------------------------------------------------- |
-| -f, --free  | Display only free domains in the output.                                                                  |
-| -z, --zones | A list of zones to check. Defaults to `com`, `net`, `org`, `biz`, `co`, `cc`, `io`, `bz`, `nu` and `app`. |
+<table>
+ <thead>
+  <tr>
+   <th>Argument</th> 
+   <th>Short</th>
+   <th>Description</th>
+  </tr>
+ </thead>
+  <tr>
+   <td>--free</td>
+   <td>-f</td>
+   <td>Display only free domains.</td>
+  </tr>
+  <tr>
+   <td>--zones</td>
+   <td>-z</td>
+   <td>Check in these zones only.</td>
+  </tr>
+</table>
 
-<details>
-  <summary><code>expensive testt</code></summary>
-  <table>
-  <tr><td>
-    <img alt="Checking domains." src="doc/check.gif" />
-  </td></tr>
-  </table>
-</details>
+<table>
+<tr/>
+<tr><td>
 
-<details>
-  <summary><code>expensive latest detest cutest attest retest -f -z com,co,cc,io,app</code></summary>
-  <table>
-  <tr><td>
-    <img alt="Checking free domains in specified zones." src="doc/check-f.gif" />
-  </td></tr>
-  </table>
-</details>
-<br/>
+```sh
+expensive testt
+```
+</td></tr>
+<tr><td>
+  [[check.gif|alt=Checking domains in multiple zones.]]
+</td></tr>
+<tr><td>
+
+```sh
+expensive latest detest cutest attest retest -f -z com,co,cc,io,app
+```
+</td></tr>
+<tr><td>
+  [[check-f.gif|alt=Checking free domains in specified zones.]]
+</td></tr>
+
+<tr><td>
 
 To check a single domain, pass the domain name, e.g.,
 
-<details>
-  <summary><code>expensive testt.co</code></summary>
-  <table>
-  <tr><td>
-    <img alt="Checking a single domain." src="doc/single.gif" />
-  </td></tr>
-  </table>
-</details>
+```sh
+expensive testt.co
+```
+</td></tr>
+<tr><td>
+  [[single.gif|alt=Checking a single domain.]]
+</td></tr>
+</table>
