@@ -27,6 +27,7 @@ expensive domain[ domain2 ...domainN] [-f] [-z com,co,etc]
 <table>
 <tr/>
 <tr><td>
+  Checks the domain name in default 10 zones.
 
 ```sh
 expensive testt
@@ -36,6 +37,7 @@ expensive testt
   [[check.gif|alt=Checking domains in multiple zones.]]
 </td></tr>
 <tr><td>
+  Expensive can look up any number of domains that are passed in the command.
 
 ```sh
 expensive latest detest cutest attest retest -f -z com,co,cc,io,app
