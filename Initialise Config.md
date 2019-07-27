@@ -1,4 +1,4 @@
-To update or initialise stored configuration values (e.g., on the first use, or to change an `API` key), run the `-I` or `--init` command. The [Configuration](../../#configuration) section explains how settings are stored in more detail.
+To update or initialise stored configuration values (e.g., on the first use, or to change an `API` key), run the `-I` or `--init` command. The [Configuration](../#configuration) section explains how settings are stored in more detail.
 
 <table>
 <tr/>
