@@ -62,3 +62,38 @@ _Expensive_ can set and unset DNS host records when using _Namecheap_ DNS servic
   </tr>
 </table>
 
+```sh
+expensive expensive-demo.com --TXT github-wiki
+```
+
+```js
+Successfully set { RecordType: 'TXT',
+  Address: 'github-wiki',
+  HostName: '@' } on expensive-demo.com. New hosts:
+
+Name  Type   Address                                                             
+www   CNAME  parkingpage.namecheap.com.                                          
+@     TXT    google-site-verification=YtZVj7zCv0Xf4rPmon2wB0bxWXshKmgKq8dL8WgRXV4
+@     URL    http://www.expensive-demo.com?from=@                                
+@     TXT    github-wiki
+```
+
+
+
+```sh
+expensive expensive-demo.com --TXT github-wiki --delete
+```
+
+```js
+Are you sure you want to unset { RecordType: 'TXT',
+  Address: 'github-wiki',
+  HostName: '@' } (y/n): [y] y
+Successfully deleted { RecordType: 'TXT',
+  Address: 'github-wiki',
+  HostName: '@' } on expensive-demo.com. New hosts:
+
+Name  Type   Address                                                             
+www   CNAME  parkingpage.namecheap.com.                                          
+@     TXT    google-site-verification=YtZVj7zCv0Xf4rPmon2wB0bxWXshKmgKq8dL8WgRXV4
+@     URL    http://www.expensive-demo.com?from=@
+```
