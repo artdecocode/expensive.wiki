@@ -1,4 +1,21 @@
-_Expensive_ can set and unset DNS host records when using _Namecheap_ DNS service.
+_Expensive_ can set and unset DNS host records when using _Namecheap_ DNS service. This is ideal for dev-ops engineers native to CLI environment who want to avoid having to click through the web-interface.
+
+## On This Page
+
+<a name="table-of-contents"></a>
+
+- [On This Page](#on-this-page)
+- [Arguments](#arguments)
+- [Creating TXT Record](#creating-txt-record)
+- [Deleting Records](#deleting-records)
+
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/0.svg]]
+</a></p>
+
+## Arguments
+
+This is the list of all possible arguments which can be used to manipulate DNS hosts.
 
 <table>
  <thead>
@@ -62,6 +79,14 @@ _Expensive_ can set and unset DNS host records when using _Namecheap_ DNS servic
   </tr>
 </table>
 
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/1.svg]]
+</a></p>
+
+## Creating TXT Record
+
+To create a TXT record, there's the `TXT` alias, which set the type _TXT_ and address equal to the value of the passed argument.
+
 ```sh
 expensive expensive-demo.com --TXT github-wiki
 ```
@@ -78,7 +103,14 @@ www   CNAME  parkingpage.namecheap.com.
 @     TXT    github-wiki
 ```
 
+<p align="center"><a href="#table-of-contents">
+  [[/.documentary/section-breaks/2.svg]]
+</a></p>
 
+
+## Deleting Records
+
+To delete a record, the `--delete` flag should be set. All other arguments must be set to match the record being deleted. If, for example, only the `--record A` is passed without the `--address`, _Expensive_ will remove all host records of type _A_.
 
 ```sh
 expensive expensive-demo.com --TXT github-wiki --delete
