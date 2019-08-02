@@ -1,0 +1,64 @@
+_Expensive_ can set and unset DNS host records when using _Namecheap_ DNS service.
+
+<table>
+ <thead>
+  <tr>
+   <th>Argument</th> 
+   <th>Short</th>
+   <th>Description</th>
+  </tr>
+ </thead>
+  <tr>
+   <td>--record</td>
+   <td></td>
+   <td>The record type. Can be one of the following:
+    <code>A</code>, <code>AAAA</code>, <code>ALIAS</code>, <code>CAA</code>, <code>CNAME</code>, <code>MX</code>, <code>MXE</code>,
+    <code>NS</code>, <code>TXT</code>, <code>URL</code>, <code>URL301</code>, <code>FRAME</code>.</td>
+  </tr>
+  <tr>
+   <td>--TXT</td>
+   <td></td>
+   <td>Add a TXT record with this address to the domain.
+    Alias for <code>--type TXT --address <TXT></code>.</td>
+  </tr>
+  <tr>
+   <td>--CNAME</td>
+   <td></td>
+   <td>Add a CNAME record with this address to the domain.
+    <code>--type CNAME --address <CNAME></code>.</td>
+  </tr>
+  <tr>
+   <td>--ttl</td>
+   <td></td>
+   <td>When adding host records, sets the <em>TTL</em>.
+    By default, namecheap sets 1800.</td>
+  </tr>
+  <tr>
+   <td>--host</td>
+   <td></td>
+   <td>The host name for adding dns records. Default <code>@</code>.</td>
+  </tr>
+  <tr>
+   <td>--address</td>
+   <td></td>
+   <td>The address of the new host record.</td>
+  </tr>
+  <tr>
+   <td>--mxpref</td>
+   <td></td>
+   <td>MX preference for hosts. Applicable to MX records only.</td>
+  </tr>
+  <tr>
+   <td>--github</td>
+   <td>-g</td>
+   <td>Setup GitHub pages for the apex domain as per docs
+    https://git.io/fjyr7 Also removes the parking page
+    and URL redirect. All other hosts are kept itact.</td>
+  </tr>
+  <tr>
+   <td>--delete</td>
+   <td></td>
+   <td>Remove the specified host record.</td>
+  </tr>
+</table>
+
