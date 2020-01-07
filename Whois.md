@@ -5,16 +5,15 @@ expensive test.org -w
 ```
 
 ```fs
-Domain Name: TEST.ORG
-Registrar URL: http://www.psi-usa.info
-Updated Date: 2019-7-27 04:31:37 (1 day ago)
-Creation Date: 1997-7-27 08:00:00 (8036 days ago)
-Registry Expiry Date: 2020-7-26 07:00:00 (in 364 days)
-Name Server: NS0.TMT.DE
- NS4.TMT.DE
- NS3.TMT.DE
- NS2.TMT.DE
- NS1.TMT.DE
+Domain Name: test.org
+Registrar URL: https://www.psi-usa.info
+Updated Date: 2019-9-14 10:09:46 (116 days ago)
+Creation Date: 1997-7-27 08:00:00 (8200 days ago)
+Name Server: ns0.tmt.de
+ ns2.tmt.de
+ ns3.tmt.de
+ ns4.tmt.de
+ ns1.tmt.de
 ```
 
 To request the extended form, the `--Whois` argument needs to be supplied.
@@ -22,30 +21,83 @@ To request the extended form, the `--Whois` argument needs to be supplied.
 <code>expensive test.org --Whois</code>
 
 ```fs
-Domain Name: TEST.ORG
+Domain Name: test.org
 Registry Domain ID: D380528-LROR
 Registrar WHOIS Server: whois.psi-usa.info
-Registrar URL: http://www.psi-usa.info
-Updated Date: 2019-07-27T01:31:37Z
+Registrar URL: https://www.psi-usa.info
+Updated Date: 2019-09-14T07:09:46Z
 Creation Date: 1997-07-27T04:00:00Z
-Registry Expiry Date: 2020-07-26T04:00:00Z
-Registrar Registration Expiration Date:
+Registrar Registration Expiration Date: 2020-10-15T16:17:16Z
 Registrar: PSI-USA, Inc. dba Domain Robot
 Registrar IANA ID: 151
 Registrar Abuse Contact Email: domain-abuse@psi-usa.info
 Registrar Abuse Contact Phone: +49.94159559482
-Reseller:
-Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
-Domain Status: autoRenewPeriod https://icann.org/epp#autoRenewPeriod
-Registrant Organization: TMT Teleservice GmbH &amp; Co.KG
+Domain Status: clientTransferProhibited https://www.icann.org/epp#clientTransferProhibited
+Registry Registrant ID: REDACTED FOR PRIVACY
+Registrant Name: REDACTED FOR PRIVACY
+Registrant Organization: TMT Teleservice GmbH & Co.KG
+Registrant Street: REDACTED FOR PRIVACY
+Registrant City: REDACTED FOR PRIVACY
 Registrant State/Province: Bayern
+Registrant Postal Code: REDACTED FOR PRIVACY
 Registrant Country: DE
-Name Server: NS0.TMT.DE
-Name Server: NS4.TMT.DE
-Name Server: NS3.TMT.DE
-Name Server: NS2.TMT.DE
-Name Server: NS1.TMT.DE
+Registrant Phone: REDACTED FOR PRIVACY
+Registrant Phone Ext: REDACTED FOR PRIVACY
+Registrant Fax: REDACTED FOR PRIVACY
+Registrant Fax Ext: REDACTED FOR PRIVACY
+Registrant Email: https://contact.domain-robot.org/test.org
+Registry Admin ID: REDACTED FOR PRIVACY
+Admin Name: REDACTED FOR PRIVACY
+Admin Organization: REDACTED FOR PRIVACY
+Admin Street: REDACTED FOR PRIVACY
+Admin City: REDACTED FOR PRIVACY
+Admin State/Province: REDACTED FOR PRIVACY
+Admin Postal Code: REDACTED FOR PRIVACY
+Admin Country: REDACTED FOR PRIVACY
+Admin Phone: REDACTED FOR PRIVACY
+Admin Phone Ext: REDACTED FOR PRIVACY
+Admin Fax: REDACTED FOR PRIVACY
+Admin Fax Ext: REDACTED FOR PRIVACY
+Admin Email: https://contact.domain-robot.org/test.org
+Registry Tech ID: REDACTED FOR PRIVACY
+Tech Name: REDACTED FOR PRIVACY
+Tech Organization: REDACTED FOR PRIVACY
+Tech Street: REDACTED FOR PRIVACY
+Tech City: REDACTED FOR PRIVACY
+Tech State/Province: REDACTED FOR PRIVACY
+Tech Postal Code: REDACTED FOR PRIVACY
+Tech Country: REDACTED FOR PRIVACY
+Tech Phone: REDACTED FOR PRIVACY
+Tech Phone Ext: REDACTED FOR PRIVACY
+Tech Fax: REDACTED FOR PRIVACY
+Tech Fax Ext: REDACTED FOR PRIVACY
+Tech Email: https://contact.domain-robot.org/test.org
+Name Server: ns0.tmt.de
+Name Server: ns2.tmt.de
+Name Server: ns3.tmt.de
+Name Server: ns4.tmt.de
+Name Server: ns1.tmt.de
 DNSSEC: unsigned
-URL of the ICANN Whois Inaccuracy Complaint Form https://www.icann.org/wicf/)
-&gt;&gt;&gt; Last update of WHOIS database: 2019-07-27T20:28:06Z
+URL of the ICANN WHOIS Data Problem Reporting System: https://wdprs.internic.net/
+>>> Last update of WHOIS database: 2020-01-07T22:49:04Z <<<
+
+For more information on Whois status codes, please visit https://www.icann.org/epp
+
+
+# Terms and conditions:
+#
+# The data in the WHOIS database of PSI-USA, Inc. is provided by
+# PSI-USA, Inc. for information purposes, and to assist persons in
+# obtaining information about or related to a domain name registration
+# record.  PSI-USA, Inc. does not guarantee its accuracy.  By submitting
+# a WHOIS query, you agree that you will use this data only for lawful
+# purposes and that, under no circumstances, you will use this data to
+#  (1) allow, enable, or otherwise support the transmission of mass
+#      unsolicited, commercial advertising or solicitations via E-mail
+#      (spam); or
+#  (2) enable high volume, automated, electronic processes that apply to
+#      PSI-USA, Inc. or its systems.
+# PSI-USA, Inc. reserves the right to modify these terms at any time.
+# By submitting this query, you agree to abide by this policy.
+#
 ```
