@@ -35,21 +35,21 @@ This is the list of all possible arguments which can be used to manipulate DNS h
   </tr>
   <tr>
    <td>--TXT</td>
-   <td></td>
+   <td>-TXT</td>
    <td>Add a TXT record with this address to the domain.
-    Alias for <code>--type TXT --address <TXT></code>.</td>
+    Alias for <code>--record TXT --address <TXT></code>.</td>
   </tr>
   <tr>
    <td>--A</td>
-   <td></td>
+   <td>-A</td>
    <td>Add an <code>A</code> record with this address to the domain.
-    Alias for <code>--type A --address <A></code>.</td>
+    Alias for <code>--record A --address <A></code>.</td>
   </tr>
   <tr>
    <td>--CNAME</td>
-   <td></td>
+   <td>-CNAME</td>
    <td>Add a CNAME record with this address to the domain.
-    <code>--type CNAME --address <CNAME></code>.</td>
+    <code>--record CNAME --address <CNAME></code>.</td>
   </tr>
   <tr>
    <td>--ttl</td>
@@ -98,12 +98,12 @@ To create a TXT record, there's the `TXT` alias, which set the type _TXT_ and ad
 expensive expensive-demo.com --TXT github-wiki
 ```
 
-<pre>Getting current hosts<a id="_ind1" href="#_ind1"><img src=".documentary/indicatrix.gif"></a>
-Setting 4 host records<a id="_ind1" href="#_ind1"><img src=".documentary/indicatrix.gif"></a>
+<pre>Getting current hosts<a id="_ind2" href="#_ind2"><img src=".documentary/indicatrix.gif"></a>
+Setting 4 host records<a id="_ind2" href="#_ind2"><img src=".documentary/indicatrix.gif"></a>
 Successfully set { RecordType: 'TXT',
   Address: 'github-wiki',
   HostName: '@' } on expensive-demo.com.
-Fetching updated hosts<a id="_ind1" href="#_ind1"><img src=".documentary/indicatrix.gif"></a>
+Fetching updated hosts<a id="_ind2" href="#_ind2"><img src=".documentary/indicatrix.gif"></a>
 
 Name  Type                  Address                 TTL 
 www   CNAME  parkingpage.namecheap.com.             1800
@@ -122,18 +122,18 @@ www   CNAME  parkingpage.namecheap.com.             1800
 To delete a record, the `--delete` flag should be set. All other arguments must be set to match the record being deleted. If, for example, only the `--record A` is passed without the `--address`, _Expensive_ will remove all host records of type _A_.
 
 ```sh
-expensive expensive-demo.com --TXT github-wiki --delete
+wiki~:$ expensive expensive-demo.com --TXT github-wiki --delete
 ```
 
-<pre>Getting current hosts<a id="_ind2" href="#_ind2"><img src=".documentary/indicatrix.gif"></a>
+<pre>Getting current hosts<a id="_ind3" href="#_ind3"><img src=".documentary/indicatrix.gif"></a>
 Are you sure you want to unset { RecordType: 'TXT',
   Address: 'github-wiki',
   HostName: '@' } (y/n): [y] y
-Setting 3 host records<a id="_ind2" href="#_ind2"><img src=".documentary/indicatrix.gif"></a>
+Setting 3 host records<a id="_ind3" href="#_ind3"><img src=".documentary/indicatrix.gif"></a>
 Successfully deleted { RecordType: 'TXT',
   Address: 'github-wiki',
   HostName: '@' } on expensive-demo.com.
-Fetching updated hosts<a id="_ind2" href="#_ind2"><img src=".documentary/indicatrix.gif"></a>
+Fetching updated hosts<a id="_ind3" href="#_ind3"><img src=".documentary/indicatrix.gif"></a>
 
 Name  Type                  Address                 TTL 
 www   CNAME  parkingpage.namecheap.com.             1800
@@ -153,13 +153,13 @@ _The example shows how to set the `AAAA` record with a given TTL for the `www` s
 wiki:~$ expensive expensive-demo.com --record AAAA --address 10.10.10.10 --ttl 3600 --host www
 ```
 
-<pre>Getting current hosts<a id="_ind3" href="#_ind3"><img src=".documentary/indicatrix.gif"></a>
-Setting 4 host records<a id="_ind3" href="#_ind3"><img src=".documentary/indicatrix.gif"></a>
+<pre>Getting current hosts<a id="_ind4" href="#_ind4"><img src=".documentary/indicatrix.gif"></a>
+Setting 4 host records<a id="_ind4" href="#_ind4"><img src=".documentary/indicatrix.gif"></a>
 Successfully set { RecordType: 'AAAA',
   Address: '10.10.10.10',
   HostName: 'www',
   TTL: '3600' } on expensive-demo.com.
-Fetching updated hosts<a id="_ind3" href="#_ind3"><img src=".documentary/indicatrix.gif"></a>
+Fetching updated hosts<a id="_ind4" href="#_ind4"><img src=".documentary/indicatrix.gif"></a>
 
 Name  Type                  Address                 TTL 
 www   AAAA   10.10.10.10                            3600
@@ -168,23 +168,23 @@ www   CNAME  parkingpage.namecheap.com.             1800
 4rPmon2wB0bxWXshKmgKq8dL8WgRXV4  1800
 @     URL    http://www.expensive-demo.com?from=@   1800</pre>
 
-_Unsetting the record is performed in the same way, but by adding `-d` options _
+_Unsetting the record is performed in the same way, but by adding the `-d` option:_
 
 ```console
 wiki:~$ expensive expensive-demo.com --record AAAA --address 10.10.10.10 --ttl 3600 -d
 ```
 
-<pre>Getting current hosts<a id="_ind4" href="#_ind4"><img src=".documentary/indicatrix.gif"></a>
+<pre>Getting current hosts<a id="_ind5" href="#_ind5"><img src=".documentary/indicatrix.gif"></a>
 Are you sure you want to unset { RecordType: 'AAAA',
   Address: '10.10.10.10',
   HostName: 'www',
   TTL: '3600' } (y/n): [y] y
-Setting 3 host records<a id="_ind4" href="#_ind4"><img src=".documentary/indicatrix.gif"></a>
+Setting 3 host records<a id="_ind5" href="#_ind5"><img src=".documentary/indicatrix.gif"></a>
 Successfully deleted { RecordType: 'AAAA',
   Address: '10.10.10.10',
   HostName: 'www',
   TTL: '3600' } on expensive-demo.com.
-Fetching updated hosts<a id="_ind4" href="#_ind4"><img src=".documentary/indicatrix.gif"></a>
+Fetching updated hosts<a id="_ind5" href="#_ind5"><img src=".documentary/indicatrix.gif"></a>
 
 Name  Type                  Address                 TTL 
 www   CNAME  parkingpage.namecheap.com.             1800

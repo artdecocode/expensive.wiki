@@ -2,7 +2,7 @@ One of the features of _Expensive_ is to be able to quickly prepare domains for 
 
 
 
-<pre>Fetching info and DNS data for expensive-github.com<a id="_ind0" href="#_ind0"><img src=".documentary/indicatrix.gif"></a>
+<pre>Fetching info and DNS data for expensive-github.com<a id="_ind1" href="#_ind1"><img src=".documentary/indicatrix.gif"></a>
 Created:        07/27/2019                                            
 Expires on:     07/27/2020                                            
 Whois enabled:  True                                                  

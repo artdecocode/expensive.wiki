@@ -79,10 +79,12 @@ Name Server: ns4.tmt.de
 Name Server: ns1.tmt.de
 DNSSEC: unsigned
 URL of the ICANN WHOIS Data Problem Reporting System: https://wdprs.internic.net/
->>> Last update of WHOIS database: 2020-01-07T22:49:04Z <<<
+>>> Last update of WHOIS database: 2020-01-07T23:32:13Z <<<
 
 For more information on Whois status codes, please visit https://www.icann.org/epp
 
+
+# Cached this answer 2020-01-08 00:32:13 (server time)
 
 # Terms and conditions:
 #
